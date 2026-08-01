@@ -1,4 +1,4 @@
-# CRM Application — MERN Stack (Assignment 14)
+# CRM Application — MERN Stack 
 
 A Customer Relationship Management (CRM) app built with MongoDB, Express.js,
 React.js, and Node.js. Includes user authentication (register/login with
